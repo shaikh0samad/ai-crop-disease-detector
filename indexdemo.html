@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Crop Disease Detector</title>
+<link rel="stylesheet" href="demo.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌾 AI Crop Disease Detector</h1>
+<p>Upload crop leaf image to detect possible disease</p>
+
+<input type="file" id="imageUpload" accept="image/*">
+<br>
+
+<button onclick="detectDisease()">Detect Disease</button>
+
+<div class="preview">
+<img id="previewImage">
+</div>
+
+<div id="result"></div>
+<script src="demo.js"></script>
+
+</div>
+</body>
+</html>
